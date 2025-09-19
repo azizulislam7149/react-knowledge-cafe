@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Weaving the Modern Rug: A Maker's Guide",
+    "cover": "https://picsum.photos/id/1025/1200/800",
+    "author": "Lina Moreno",
+    "author_img": "https://randomuser.me/api/portraits/women/6.jpg",
+    "reading_time": 7 ,
+    "posted_date": "2025-09-12",
+    "hash_tags": ["#dyeing", "#wool", "#homemade"]
+  },
+  {
+    "id": 2,
+    "name": "Natural Fibers: Choosing the Right Material",
+    "cover": "https://picsum.photos/id/1027/1200/800",
+    "author": "Arjun Patel",
+    "author_img": "https://randomuser.me/api/portraits/men/2.jpg",
+    "reading_time": 5 ,
+    "posted_date": "2025-08-28",
+    "hash_tags": ["#dyeing", "#wool", "#homemade"]
+  },
+  {
+    "id": 3,
+    "name": "Color Theory for Rug Designers",
+    "cover": "https://picsum.photos/id/1035/1200/800",
+    "author": "Maya Thompson",
+    "author_img": "https://randomuser.me/api/portraits/women/7.jpg",
+    "reading_time": 9 ,
+    "posted_date": "2025-07-03",
+    "hash_tags": ["#dyeing", "#wool", "#homemade"]
+  },
+  {
+    "id": 4,
+    "name": "Tufting Techniques: From Beginner to Pro",
+    "cover": "https://picsum.photos/id/1041/1200/800",
+    "author": "Omar Khalid",
+    "author-_img": "https://randomuser.me/api/portraits/men/3.jpg",
+    "reading_time": 11 ,
+    "posted-date": "2025-06-18",
+    "hash_tags": ["#dyeing", "#wool", "#homemade"]
+  },
+  {
+    "id": 5,
+    "name": "Sustainable Rug Making: Low-Waste Processes",
+    "cover": "https://picsum.photos/id/1050/1200/800",
+    "author": "Sofia Li",
+    "author_img": "https://randomuser.me/api/portraits/women/8.jpg",
+    "reading_time": 6 ,
+    "posted_date": "2025-05-09",
+    "hash_tags": ["#dyeing", "#wool", "#homemade"]
+  },
+  {
+    "id": 6,
+    "name": "Hand-Knotted vs Machine-Made: Pros & Cons",
+    "cover": "https://picsum.photos/id/1062/1200/800",
+    "author": "Diego Ruiz",
+    "author_img": "https://randomuser.me/api/portraits/men/4.jpg",
+    "reading_time": 8 ,
+    "posted_date": "2025-04-21",
+    "hash_tags": ["#dyeing", "#wool", "#homemade"]
+  },
+  {
+    "id": 7,
+    "name": "Finishing Touches: Edges, Fringes, and Care",
+    "cover": "https://picsum.photos/id/1074/1200/800",
+    "author": "Ayesha Rahman",
+    "author_img": "https://randomuser.me/api/portraits/women/9.jpg",
+    "reading_time": 4 ,
+    "posted_date": "2025-03-15",
+    "hash_tags": ["#dyeing", "#wool", "#homemade"]
+  },
+  {
+    "id": 8,
+    "name": "Pattern Development for Contemporary Rugs",
+    "cover": "https://picsum.photos/id/1084/1200/800",
+    "author": "Liam O'Connor",
+    "author_img": "https://randomuser.me/api/portraits/men/5.jpg",
+    "reading_time": 10,
+    "posted_date": "2025-02-02",
+    "hash_tags": ["#dyeing", "#wool", "#homemade"]
+  },
+  {
+    "id": 9,
+    "name": "Dyeing Wool at Home: Simple Recipes",
+    "cover": "https://picsum.photos/id/1080/1200/800",
+    "author": "Nora Svensson",
+    "author_img": "https://randomuser.me/api/portraits/women/10.jpg",
+    "reading_time": 2,
+    "posted_date": "2025-01-11",
+    "hash_tags": ["#dyeing", "#wool", "#homemade"]
+  },
+  {
+    "id": 10,
+    "name": "Starting a Rug-Making Business: First Steps",
+    "cover": "https://picsum.photos/id/1090/1200/800",
+    "author": "Kai Nakamura",
+    "author_img": "https://randomuser.me/api/portraits/men/1.jpg",
+    "reading_time": 14,
+    "posted_date": "2024-12-05",
+    "hash_tags": ["#dyeing", "#wool", "#homemade"]
+  }
+]
